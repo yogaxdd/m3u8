@@ -1,0 +1,33 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="12" tvg-name="tvOne" group-title="Indonesia",tvOne
+http://op-group1-swiftservehd-1.dens.tv/h/h40/01.m3u8
+
+#EXTINF:-1 tvg-id="17" tvg-name="TVRI Nasional" group-title="Indonesia",TVRI Nasional
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:123.0) Gecko/20100101 Firefox/123.0
+#EXTVLCOPT:http-referrer=https://klik.tvri.go.id/
+https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8|User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%3B%20rv%3A123.0%29%20Gecko%2F20100101%20Firefox%2F123.0&Referer=https%3A%2F%2Fklik.tvri.go.id%2F&Origin=https%3A%2F%2Fklik.tvri.go.id%2F
+
+#EXTINF:-1 tvg-id="824" tvg-name="ANIPLUS Asia" group-title="Indonesia",ANIPLUS Asia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:128.0) Gecko/20100101 Firefox/128.0
+https://op-group1-swiftservehd-1.dens.tv/h/h201/02.m3u8|User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%3B%20rv%3A128.0%29%20Gecko%2F20100101%20Firefox%2F128.0
+
+#EXTINF:-1 tvg-id="28" tvg-name="BTV" group-title="Indonesia",BTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://op-group1-swiftservehd-1.dens.tv/h/h210/01.m3u8|User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%3B%20rv%3A146.0%29%20Gecko%2F20100101%20Firefox%2F146.0
+
+#EXTINF:-1 tvg-id="65" tvg-name="Garuda TV" group-title="Indonesia",Garuda TV
+#EXTVLCOPT:http-user-agent=VLC/3.0.9 LibVLC/3.0.9 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+https://hgmtv.com:19360/garudatvlivestreaming/720p.m3u8|User-Agent=VLC%2F3.0.9%20LibVLC%2F3.0.9%20Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F109.0.0.0%20Safari%2F537.36
+
+#EXTINF:-1 tvg-id="30" tvg-name="Nusantara TV" group-title="Indonesia",Nusantara TV
+https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="110" tvg-name="Rodja.tv" group-title="Indonesia",Rodja.tv
+https://rodjatv.com/rodjatv/live.m3u8
+
+#EXTINF:-1 tvg-id="155" tvg-name="TV9 Nusantara" group-title="Indonesia",TV9 Nusantara
+http://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
+
+#EXTINF:-1 tvg-id="84" tvg-name="UG.tv" group-title="Indonesia",UG.tv
+https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8
